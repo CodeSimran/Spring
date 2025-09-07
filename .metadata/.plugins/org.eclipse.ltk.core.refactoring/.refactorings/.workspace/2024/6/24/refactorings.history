@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;maven-archetype-webapp&apos; to &apos;employee-web-app&apos;" description="Rename resource &apos;maven-archetype-webapp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/maven-archetype-webapp" name="employee-web-app" stamp="1718017517758" updateReferences="true"/>
+</session>

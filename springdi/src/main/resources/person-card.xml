@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/context
+            http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+            
+            <!-- Constructor Injection by using ref attribute  -->
+            <bean id="card" class="org.jsp.springdi.PanCard">
+            <property name="number" value="ABCDE1234F"/>
+            <property name="age" value="25"/>            
+            </bean>
+            
+            <bean id="person1" class="org.jsp.springdi.Person">
+            <constructor-arg type="" index="0" ref="card"/>
+            </bean>
+            
+            <!-- Constructor Injection  by using nested bean  -->
+            <bean id="person2" class="org.jsp.springdi.Person">
+             <constructor-arg name="panCard">
+               <bean class="org.jsp.springdi.PanCard">
+               <property name="number" value="QWERT9876W"/>
+               <property name="age" value="65"/>
+               </bean>
+             </constructor-arg>
+            </bean>
+</beans>

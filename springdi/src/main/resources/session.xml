@@ -1,0 +1,41 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/context
+            http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+            
+            
+            <bean id="MyDataSource" class="org.jsp.springdi.autowiring.MyDataSource">
+            <property name="url" value="https:abcghj"/>
+            <property name="user" value="ABC"/>
+            <property name="password" value="abc1234"/>
+            <property name="driverClassName" value="QWERTH"/>
+            </bean>
+            
+            <bean id="MySessionFactory" class="org.jsp.springdi.autowiring.MySessionFactory">
+           
+             
+                  <!-- Injecting Properties -->
+             <property name="hibernateProperties">
+             <props>
+             <prop key="propertyA">Development</prop>
+             <prop key="department_location">BTM Layout,Bangaluru</prop>
+             <prop key="Number_of_employees">Three</prop>
+             </props>
+             </property> 
+             
+             
+             <!-- Injecting List -->
+             <property name="mappingResources">
+             <list>
+             <value>ABC</value>
+             <value>PQR</value>
+             <value>XYZ</value>
+             </list>
+             </property>
+            
+            </bean>
+  
+            </beans>
